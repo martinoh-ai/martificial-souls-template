@@ -16,7 +16,7 @@ liste de lecture.
 - Personal brand : Martin Ohannessian, ex-Le Petit Ballon (40M€ CA), solo entrepreneur AI
 - AI Lab : SaaS portfolio (Benchfolk LIVE, AirLift roadmap Q4 2026, futurs)
 - 11 agents 24/7 sur VPS
-- Brain GitHub public
+- Brain sur GitHub, dépôt privé (`martinoh-ai/martificial-brain`, vérifié le 2026-12-13)
 
 ## Documents brain ciblés pour ce projet
 
