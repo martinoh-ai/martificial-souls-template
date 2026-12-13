@@ -15,7 +15,7 @@ liste de lecture.
 **Martificial** — Marque personnelle tech / AI builder de Martin (= AI Lab + Personal Brand).
 - Personal brand : Martin Ohannessian, ex-Le Petit Ballon (40M€ CA), solo entrepreneur AI
 - AI Lab : SaaS portfolio (Benchfolk LIVE, AirLift roadmap Q4 2026, futurs)
-- 11 agents 24/7 sur VPS
+- Pas d'agents autonomes en continu : flotte du serveur en sommeil depuis le 16 juillet 2026, Agent OS archivé le 25 novembre 2026. Tâches planifiées sur le Mac mini (Brain, Le Bureau, tâches par pilier), vérifié le 2026-12-13
 - Brain sur GitHub, dépôt privé (`martinoh-ai/martificial-brain`, vérifié le 2026-12-13)
 
 ## Documents brain ciblés pour ce projet
